@@ -25,6 +25,7 @@ h1{font-size:clamp(38px,6vw,76px);line-height:1.04}
 .lead{margin:24px 0 0;max-width:640px;font-size:19px}
 figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
 .btns{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:560px){.cites li{flex-direction:column}.cites .py{flex:none}.cites .py:empty{display:none}}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 20px;border:1.5px solid var(--sea);border-radius:22px;text-decoration:none;font-weight:500}
 .btn:hover{background:var(--mist)}.solid{background:var(--sea);color:var(--paper)}.solid:hover{background:var(--ink);color:var(--paper)}
 .dark{background:var(--sea);color:var(--paper);padding-block:clamp(40px,6vw,72px)}.dark h2{color:inherit}
@@ -55,6 +56,7 @@ figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
 .figs{flex:1 1 100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}.figs img{aspect-ratio:3/2}.forum-listening{object-position:70% center}
 .about{display:flex;flex-wrap:wrap;gap:48px;padding-block:clamp(48px,7vw,88px)}.abt{flex:999 1 560px;min-width:0}.abt p{max-width:660px;font:500 19px/1.75 Taviraj,serif;margin:20px 0 0}
 aside{flex:1 1 300px;font-size:15px}aside img{max-width:360px;aspect-ratio:1/1;object-position:center 12%}aside h3{margin-top:28px;font-size:16px;font-weight:600}aside ul{list-style:none;padding:0;margin:8px 0 0}aside li{margin-bottom:6px}
+.cites{list-style:none;margin:20px 0 0;padding:0}.cites li{display:flex;gap:4px 24px;padding:14px 0;border-top:1px solid var(--mist)}.ct{flex:1;min-width:0;overflow-wrap:anywhere;max-width:860px;font-size:16px}.ix{white-space:nowrap;font-size:13px;font-weight:600;color:var(--sea);background:var(--mist);border-radius:4px;padding:2px 7px}.cites a{font-size:14px}
 .yr{margin-top:40px;border-top:1px solid var(--mist);padding-top:20px}.yr ul{list-style:none;padding:0;margin:0}.yr li{padding:16px 0;max-width:860px}
 footer{background:var(--ink);color:var(--mist);font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;padding-block:48px}footer a,footer a:hover{color:var(--paper)}.ft{font:500 24px Taviraj,serif;color:var(--paper)}footer p{margin:8px 0 0}.fl{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:flex-start}
 @media (max-width:560px){.row{padding-left:14px;padding-right:14px;flex-direction:column;align-items:stretch}.tn,.track,.yrs{flex:none}.axis .tn{display:none}.dot{width:20px;margin-left:-10px}}
